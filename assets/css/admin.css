@@ -1,0 +1,34 @@
+/**
+ * Content Management System - Admin UI/UX Styles
+ * Author: Molla Samser (Founder - RSK World)
+ * Website: https://rskworld.in
+ * Contact: help@rskworld.in | support@rskworld.in
+ * Phone: +91 93305 39277
+ * Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India - 713147
+ * Year: 2026
+ * © 2026 RSK World. All rights reserved.
+ */
+
+.admin-body { background: #f1f3f5; min-height: 100vh; }
+.admin-sidebar { min-height: calc(100vh - 56px); position: sticky; top: 0; }
+.admin-sidebar .nav-link { transition: background .15s, color .15s; }
+.admin-sidebar .nav-link:hover { background: rgba(0,0,0,.06); color: var(--bs-primary) !important; }
+.admin-main { max-width: 100%; }
+.card { border: none; box-shadow: 0 1px 3px rgba(0,0,0,.08); border-radius: .5rem; }
+.card-header { background: #fff; border-bottom: 1px solid #eee; font-weight: 600; }
+.stat-card { transition: transform .2s, box-shadow .2s; }
+.stat-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,.1); }
+.stat-card .stat-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; }
+.table th { font-weight: 600; color: #495057; }
+.btn-group-actions .btn { padding: .25rem .5rem; }
+.summernote-wrapper .note-editor { border-radius: .375rem; }
+.toast-top-right { top: 70px; right: 12px; }
+.media-thumb { width: 100%; height: 120px; object-fit: cover; border-radius: .375rem; cursor: pointer; }
+.media-thumb:hover { opacity: .9; }
+.activity-item { border-left: 3px solid transparent; padding-left: .75rem; }
+.activity-item.create { border-color: #198754; }
+.activity-item.update { border-color: #0d6efd; }
+.activity-item.delete { border-color: #dc3545; }
+.dt-bootstrap5 { padding: 0; }
+.flatpickr-input[readonly] { background: #fff; cursor: pointer; }
+.bulk-actions-bar { background: #e9ecef; border-radius: .375rem; padding: .5rem .75rem; margin-bottom: 1rem; }
